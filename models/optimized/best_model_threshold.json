@@ -1,0 +1,6 @@
+{
+    "model": "Balanced Decision Tree",
+    "threshold": 0.5345809601301872,
+    "selection_metric": "Validation Attack F2-score",
+    "validation_f2_score": 0.9992668121675078
+}
